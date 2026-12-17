@@ -1,0 +1,6 @@
+#!/usr/bin/env ruby
+$LOAD_PATH.unshift File.expand_path("../lib", __dir__)
+require "msf_console_bridge"
+
+bridge = MsfConsoleBridge.new
+bridge.start

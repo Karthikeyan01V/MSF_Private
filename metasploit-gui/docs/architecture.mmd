@@ -1,0 +1,7 @@
+graph TD
+WINDOW[Main Window] --> CONSOLE[Console Pane]
+WINDOW --> TREE[Module Browser]
+WINDOW --> FORMS[Option Forms]
+WINDOW --> JOBS[Job Monitor]
+CONSOLE --> BRIDGE[MsfConsoleBridge PTY]
+BRIDGE --> MSF[msfconsole]
